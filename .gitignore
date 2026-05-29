@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# Data (too large for git — document in resources/datasets.md)
+data/traces/*.csv
+data/traces/*.bin
+data/traces/*.txt
+*.champsim
+*.trace
+
+# Models (too large for git)
+models/*.pt
+models/*.pth
+models/*.onnx
+*.pkl
+
+# Results (commit selectively)
+results/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+.env
+*.key
